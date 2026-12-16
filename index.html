@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Drag Timer GPS 603 meter">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Drag Timer V2</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">DT</span><div><strong>DRAG TIMER</strong><small>GPS PERFORMANCE • V2</small></div></div>
+      <div class="gps-pill"><i id="gpsDot"></i><span id="gpsStatus">GPS OFF</span></div>
+    </header>
+
+    <section class="hero panel">
+      <div class="eyebrow">DISTANCE RUN</div>
+      <div class="distance"><span id="distance">0.0</span><small>m</small></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="progress-meta"><span>START</span><strong>603 METER</strong><span id="progressPct">0%</span></div>
+      <div class="timer-label">ELAPSED TIME</div>
+      <div class="timer" id="timer">00:00.000</div>
+      <div class="status-line" id="runStatus">Tekan START untuk mengaktifkan GPS</div>
+    </section>
+
+    <section class="stats">
+      <div class="panel stat"><span>KECEPATAN</span><strong id="speed">0.0 <small>km/j</small></strong></div>
+      <div class="panel stat"><span>AKURASI GPS</span><strong id="accuracy">-- <small>m</small></strong></div>
+    </section>
+
+    <section class="controls">
+      <button id="startBtn" class="start-btn">START</button>
+      <button id="resetBtn" class="reset-btn" disabled>RESET</button>
+    </section>
+
+    <section class="panel result-panel">
+      <div class="result-heading"><div><span class="eyebrow">LAST RUN</span><h2>Hasil terakhir</h2></div><span class="result-tag" id="resultTag">BELUM ADA</span></div>
+      <div class="result-time" id="resultTime">--:--.---</div>
+      <div class="result-grid">
+        <div><small>JARAK</small><strong id="resultDistance">-- m</strong></div>
+        <div><small>WAKTU</small><strong id="resultDate">--</strong></div>
+      </div>
+    </section>
+    <footer>Gunakan di area tertutup dan aman. GPS ponsel memiliki toleransi akurasi.</footer>
+  </main>
+  <script src="gps.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

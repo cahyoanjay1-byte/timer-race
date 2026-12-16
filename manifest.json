@@ -1,0 +1,12 @@
+{
+  "name": "Drag Timer V2",
+  "short_name": "Drag Timer",
+  "description": "GPS Drag Timer 603 meter",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1117",
+  "theme_color": "#101820",
+  "icons": []
+}
